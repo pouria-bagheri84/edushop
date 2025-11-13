@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: mikhak;
+  src: url("./assets/fonts/mikhak-400.eot"),
+  url("./assets/fonts/mikhak-400.woff2"),
+  url("./assets/fonts/mikhak-400.woff"),
+  url("./assets/fonts/mikhak-400.ttf");
+}
+
+  
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: mikhak !important;
+}
+
+html, body {
+  font-family: 'Inter', sans-serif;
+  direction: rtl;
+  text-align: right;
+}
+
+body {
+  background-color: #f9fafb;
+  line-height: 1.6;
+}
+
+input, select, button, textarea {
+  font-family: inherit;
+}
+
+/* اسکرول نرم */
+html {
+  scroll-behavior: smooth;
+}
